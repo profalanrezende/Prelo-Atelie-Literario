@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prelo — ateliê de livros</title>
+<meta name="description" content="Prelo, ateliê de livros: escreva sem distração, diagrame como uma editora e exporte em PDF/A e DOCX. Funciona offline.">
+<meta name="theme-color" content="#e6e9ee">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Prelo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="splash"><div class="splash-cover"><div class="sc-mark" id="splash-mark"></div><div class="sc-word" id="splash-word"></div><p class="sc-tag">Ateliê de livros</p></div></div>
+<div id="app" hidden></div>
+<div id="dialogs"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:2rem;font:16px sans-serif">O Prelo precisa de JavaScript para funcionar.</p></noscript>
+<script src="js/core/brand.js"></script>
+<script>(function(){var B=Lauda.BRAND;document.getElementById("splash-mark").innerHTML=B.markSvg(112);document.getElementById("splash-word").innerHTML=B.wordSvg(64);})();</script>
+<script src="js/vendor/vendor.js"></script>
+<script src="js/core/formats.js"></script>
+<script src="js/core/model.js"></script>
+<script src="js/core/goals.js"></script>
+<script src="js/core/fonts.js"></script>
+<script src="js/core/typeset.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/core/images.js"></script>
+<script src="js/export/icc.js"></script>
+<script src="js/export/pdf.js"></script>
+<script src="js/export/docx.js"></script>
+<script src="js/export/epub.js"></script>
+<script src="js/ui/util.js"></script>
+<script src="js/ui/launcher.js"></script>
+<script src="js/ui/editor.js"></script>
+<script src="js/ui/preview.js"></script>
+<script src="js/ui/panels.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
